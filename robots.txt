@@ -1,0 +1,19 @@
+# robots.txt for chinawithease.com
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+Sitemap: https://chinawithease.com/sitemap.xml
+
+Host: https://chinawithease.com
